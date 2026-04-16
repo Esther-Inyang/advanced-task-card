@@ -4,11 +4,11 @@ A responsive and user-friendly high-fidelity task card, built with HTML, CSS, Ja
 
 ## Live Demo
 
-https://task-card-beta.vercel.app/
+https://advanced-task-card.vercel.app/
 
 ## GitHub Repostitory
 
-https://github.com/Esther-Inyang/task-card
+https://github.com/Esther-Inyang/profile-card
 
 ## How to Run Locally
 
